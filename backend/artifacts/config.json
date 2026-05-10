@@ -1,0 +1,4 @@
+{
+  "threshold": 0.48,
+  "model_name": "contrastive_mpnet_plus_features_xgb"
+}

@@ -1,0 +1,15 @@
+{
+  "input_type": "text",
+  "feature_names": [
+    "char_len",
+    "word_count",
+    "uppercase",
+    "exclam",
+    "question",
+    "self_focus",
+    "stress_words",
+    "calm_score",
+    "trauma_score",
+    "confusion_score"
+  ]
+}
